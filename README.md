@@ -1,5 +1,5 @@
                                               
-                                    RBI Economic & Financial Analytics Dashboard | Power BI    
+                                    RBI Economic & Financial Analytics Dashboard | Power BI
 
 # 1. Project Title / Headline
 
