@@ -1,6 +1,5 @@
-<img width="1833" height="1820" alt="image" src="https://github.com/user-attachments/assets/009cd2a5-dab2-4218-8597-d3f2492020b8" /><img width="1833" height="1820" alt="image" src="https://github.com/user-attachments/assets/01e3ce8d-93f9-442a-8177-3fc6bf6969b2" />                                 [Uploading image.png…]()
-                                           RBI Economic & Financial Analytics Dashboard          
-# 🇮🇳 RBI Economic & Financial Analytics Dashboard | Power BI
+                                              
+                                    RBI Economic & Financial Analytics Dashboard | Power BI    
 
 # 1. Project Title / Headline
 
